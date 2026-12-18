@@ -7,7 +7,7 @@ import pandas as pd
 from fastapi import FastAPI, HTTPException, Body
 from fastapi.middleware.cors import CORSMiddleware
 
-DEFAULT_PROJECT_DIR = Path(r"C:\Projects\Financial Planning & Analysis (FP&A) Analyst")
+DEFAULT_PROJECT_DIR = (     Path(__file__).resolve().parent     / "Financial Planning & Analysis (FP&A) Analyst" )
 FPNA_PROJECT_DIR = Path(os.getenv("FINSIGHT_FPNA_DIR", str(DEFAULT_PROJECT_DIR))).expanduser()
 OUTPUTS_DIR = FPNA_PROJECT_DIR / "outputs"
 
@@ -17,9 +17,18 @@ app = FastAPI(
     version="1.1.0",
 )
 
+ALLOWED_ORIGINS = [
+    origin.strip()
+    for origin in os.getenv(
+        "FINSIGHT_ALLOWED_ORIGINS",
+        "http://localhost:3000,http://127.0.0.1:3000"
+    ).split(",")
+    if origin.strip()
+]
+
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:3000", "http://127.0.0.1:3000"],
+    allow_origins=ALLOWED_ORIGINS,
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
