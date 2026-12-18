@@ -1983,7 +1983,7 @@ function ReportsExportsWorkspace({
 
 
 
-const FINSIGHT_API_BASE = (process.env.NEXT_PUBLIC_API_URL || "http://127.0.0.1:8000").replace(/\/$/, "");
+const FINSIGHT_API_BASE = (process.env.NEXT_PUBLIC_API_URL || "https://finsight-ai-api-93wk.onrender.com").replace(/\/$/, "");
 
 type ApiRecord = Record<string, unknown>;
 
