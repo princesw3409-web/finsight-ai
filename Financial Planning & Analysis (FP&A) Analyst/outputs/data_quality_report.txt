@@ -1,0 +1,13 @@
+TATA CONSUMER FP&A - DATA QUALITY REPORT
+=============================================
+
+PASS: Excel file exists
+PASS: Dataset contains records
+PASS: No duplicate quarters
+PASS: No missing quarter dates
+PASS: No missing financial values
+PASS: No negative financial values
+PASS: Source URLs available
+
+Total records: 8
+Duplicate quarters: 0

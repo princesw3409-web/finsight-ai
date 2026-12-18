@@ -1,0 +1,18 @@
+TATA CONSUMER PRODUCTS — FINANCIAL ANALYSIS
+==========================================================
+
+Workbook used: Tata_Consumer_Products_FP&A_Stage1_Real_Data.xlsx
+Period: Q3 FY2024-25 to Q2 FY2026-27
+Quarters analysed: 8
+
+Latest quarter: Q2 FY2026-27
+Revenue: ₹5,661 crore
+EBITDA: ₹794 crore
+Group net profit: ₹470 crore
+EBITDA margin: 14.03%
+Group net profit margin: 8.30%
+
+Company-reported YoY rates are kept separate from Python growth
+calculated using rounded headline values. Differences can occur
+because published growth may use unrounded figures or specific
+company reporting definitions. Margins and QoQ rates are analyst-derived.

@@ -1,0 +1,23 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Backups and temporary scripts
+*.bak
+repair_*.py
+add_finsight_analyst.py
+
+# Next.js
+finsight-ai/node_modules/
+finsight-ai/.next/
+finsight-ai/out/
+
+# Temporary files
+.DS_Store

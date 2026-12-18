@@ -1,0 +1,12 @@
+Sheet,Field,Definition
+Quarterly_Actuals,Revenue_from_Operations_INR_Cr,Official reported consolidated revenue from operations for the quarter.
+Quarterly_Actuals,EBITDA_INR_Cr,Official reported consolidated EBITDA for the quarter.
+Quarterly_Actuals,Group_Net_Profit_INR_Cr,Official reported group net profit for the quarter.
+Quarterly_Actuals,EBITDA_Margin,Analyst-derived: EBITDA / revenue from operations.
+Quarterly_Actuals,Group_Net_Profit_Margin,Analyst-derived: group net profit / revenue from operations.
+Quarterly_Actuals,QoQ_Revenue_Growth,Analyst-derived: current quarter revenue / prior quarter revenue - 1.
+Quarterly_Actuals,QoQ_EBITDA_Growth,Analyst-derived: current quarter EBITDA / prior quarter EBITDA - 1.
+Annual_Highlights,Revenue_from_Operations_INR_Cr,Published annual consolidated revenue from operations.
+Annual_Highlights,EBITDA_INR_Cr,Published annual consolidated EBITDA.
+Annual_Highlights,Group_Net_Profit_INR_Cr,Published annual group net profit.
+Analyst_Assumptions,Budget_or_Forecast_Input,Blank input area for estimates created by the analyst; not company-reported data.

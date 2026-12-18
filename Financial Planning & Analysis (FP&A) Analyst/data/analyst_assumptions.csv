@@ -1,0 +1,11 @@
+Assumption,Setting,Explanation
+Reporting basis,Consolidated,Fixed project scope; do not mix standalone and consolidated figures.
+Currency,INR crore,As reported by Tata Consumer Products.
+Historical window,Q3 FY2024-25 to Q2 FY2026-27,Eight quarters covering 24 months.
+Actuals policy,Reported figures only,"Quarterly revenue, EBITDA and group net profit sourced from company releases."
+Analyst estimates,Not populated in Stage 1,Budgets and forecasts will be separately created and explicitly labelled analyst estimates.
+Quarterly granularity,"Quarterly, not monthly",Public disclosures support quarterly actuals; no invented monthly actuals.
+Comparability,Use reported consolidated figures,"Acquisitions, portfolio changes, exceptional items and accounting classifications can affect comparisons."
+Profit measure,Group Net Profit,Use company-reported group net profit; do not substitute PAT before exceptional items.
+EBITDA margin,Analyst-derived,EBITDA divided by revenue from operations.
+Budget variance,Not available as company internal budget,Any future budget must be modelled as an analyst-created planning case.

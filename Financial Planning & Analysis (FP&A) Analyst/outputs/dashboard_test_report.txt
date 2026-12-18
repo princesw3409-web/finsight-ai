@@ -1,0 +1,11 @@
+Source workbook: Tata_Consumer_Products_FP&A_Stage1_Real_Data.xlsx
+Python: 3.12.10
+PASS  Test 1 Workbook creation
+PASS  Test 2 Worksheets
+PASS  Test 3 Historical actuals  8 quarters match the source workbook
+PASS  Test 4 Forecast and transition  8 actual then 4 forecast, no overlap
+PASS  Test 5 Scenarios
+PASS  Test 6 Charts  4 charts, separate actual/forecast series, no overlap
+PASS  Test 7 Financial integrity  inputs unchanged, methodology reproduces the CSV
+PASS  Test 8 Excel formula recalculation  Excel is instructed to recalculate formulas on open and save
+OVERALL: PASS (8/8)
